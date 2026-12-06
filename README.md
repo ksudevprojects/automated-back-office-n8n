@@ -1,6 +1,6 @@
 # The Automated Back-Office — Companion Repository (Ksu Dev)
 
-**Official companion repository for [*The Automated Back-Office: The Non-Developer's Playbook for n8n & AI Agent Workflows*](https://payhip.com/b/sxj9g)** (*The Non-Developer's AI Stack*, Book 2) by **Ksu Dev**.
+**Official companion repository for [*The Automated Back-Office: The Non-Developer's Playbook for n8n & AI Agent Workflows*](https://www.amazon.com/dp/B0HV2BSDVY)** (*The Non-Developer's AI Stack*, Book 2) by **Ksu Dev**.
 
 Replace $300+/month per-task Zapier & Make bills with reliable, self-hosted **n8n AI Agent workflows** running on a **$6/month VPS**—complete with strict JSON Output Parsers, pre-LLM PII scrubbing, deterministic JavaScript math checks, and Human-in-the-Loop guardrails.
 
@@ -19,6 +19,8 @@ Replace $300+/month per-task Zapier & Make bills with reliable, self-hosted **n8
 
 ## Playbook Editions & Downloads
 
+- **Amazon Kindle Edition ($7.99 — Live Now):** https://www.amazon.com/dp/B0HV2BSDVY
+- **Google Play Books Edition:** https://play.google.com/store/books/details?id=kpM5EgAAQBAJ
 - **Free $0 n8n AI Agent Starter Pack (Cost Benchmark + 10-Point Guardrails Checklist):** https://payhip.com/b/MBGkd
 - **Direct Pro Automation Kit ($29 — Full 66-Page Designer PDF + DRM-Free EPUB + All 4 Import-Ready n8n `.json` Workflows + $6/mo Docker Compose Stack + AI Privacy SOP):** https://payhip.com/b/sxj9g *(Kindle/Google Play readers: use code `READER10` for $10 off!)*
 - **Free Public Notion Command Center (Duplicateable Template):** https://ksudev.notion.site/The-Non-Developer-s-Vibe-Coding-Command-Center-42be577171e180ccb267c13f43dd81d3
