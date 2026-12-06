@@ -38,3 +38,11 @@ Replace $300+/month per-task Zapier & Make bills with reliable, self-hosted **n8
 ---
 
 *Built by **Ksu Dev** — [ksudev-tools.pages.dev](https://ksudev-tools.pages.dev/) | [payhip.com/KSUDEV](https://payhip.com/KSUDEV)*
+
+## Related Free Resource: ZeroSubStack
+
+Looking to replace Zapier, Notion, Airtable, DocuSign, HubSpot, and 20+ recurring B2B SaaS tools with audited $0 open-source & browser-local alternatives (including n8n)?
+
+- **48-Tool Zero-Subscription Directory:** [zerosubstack.pages.dev](https://zerosubstack.pages.dev/)
+- **Interactive 3-Year SaaS Burn Calculator:** [zerosubstack.pages.dev/calculator/](https://zerosubstack.pages.dev/calculator/)
+- **Best Free Zapier Alternatives (2026 Audit):** [zerosubstack.pages.dev/replace/zapier/](https://zerosubstack.pages.dev/replace/zapier/)
